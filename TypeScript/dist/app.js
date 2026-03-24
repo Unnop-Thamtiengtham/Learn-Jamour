@@ -97,3 +97,76 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // }
 // total = price - discount
 // console.log(`${typeMovie} Price ${total}`)
+//* ************** แบบทดสอบทำ loop *******************
+//* Answer ข้อที่ 1
+// for (let i = 0; i < 10 ; i++) {
+//     console.log(i)
+// }
+//* Answer ข้อที่ 2
+// let sum : number = 0
+// for (let i = 0; i <= 100; i++) {
+//     sum += i
+// }
+// console.log(sum)
+//* Answer ข้อที่ 3
+// let num : number =5
+// for(let i = 1; i <= 12 ; i++){
+//     let sum = num * i;
+//     console.log(`${num} x ${i} = ${sum}`)
+// }
+//* Answer ข้อที่ 4 และ 5
+// let sum = 0
+// for (let i = 2; i <= 20; i += 2){
+//    if (i % 2 == 0){
+//     console.log(i)
+//     sum += i
+//    }  
+// }
+// console.log("Sum =", sum)
+//* Answer ข้อที่ 6
+// let str : string = "Hello"
+// let result = ""
+// for (let i = str.length - 1; i >= 0; i--){
+//     result += str[i]
+// }
+// console.log(result)
+//* Answer ข้อที่ 7
+// let num = 9
+// let total : number = 1
+// for(let i = 1; i <= num; i++){
+//     total *= i
+// }
+//   console.log(total)
+//* Answer ข้อที่ 8
+// let num = 10
+// for (let i = num ; i >= 1; i--){
+//     let star =""
+//     for(let j = 1; j <= i; j++){
+//         star += "*"
+//     }
+//     console.log(star)
+// }
+//* Answer ข้อที่ 9 daimond
+let num = 5;
+// top
+for (let i = 1; i <= num; i++) {
+    let star = "";
+    for (let k = 1; k <= num - i; k++) {
+        star += " ";
+    }
+    for (let j = 1; j <= (2 * i - 1); j++) {
+        star += "*";
+    }
+    console.log(star);
+}
+// bottom
+for (let i = num - 1; i >= 1; i--) {
+    let star = "";
+    for (let k = 1; k <= num - i; k++) {
+        star += " ";
+    }
+    for (let j = 1; j <= (2 * i - 1); j++) {
+        star += "*";
+    }
+    console.log(star);
+}
